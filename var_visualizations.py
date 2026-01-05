@@ -72,6 +72,8 @@ class VaRVisualizer:
         from scipy import stats
         stats.probplot(self.returns, dist="norm", plot=ax2)
         ax2.set_title('Q-Q Plot (Normal Distribution)', fontsize=14, fontweight='bold')
+        ax2.set_xlabel('Theoretical Quantiles', fontsize=12)
+        ax2.set_ylabel('Ordered Values', fontsize=12)
         ax2.grid(True, alpha=0.3)
         
         plt.tight_layout()
