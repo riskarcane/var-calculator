@@ -74,6 +74,19 @@ python test_real_data.py
 
 ## Example Output
 
+### Portfolio Distribution with VaR
+![Distribution Analysis](sample_outputs/var_distribution.png)
+*Distribution of portfolio returns with 95% VaR and CVaR thresholds*
+
+### VaR Methodology Comparison
+![VaR Comparison](sample_outputs/var_comparison.png)
+*Comparison across Historical, Parametric, Monte Carlo, and CVaR methods*
+
+### Risk Dashboard
+![Risk Dashboard](sample_outputs/risk_dashboard.png)
+*Complete risk analysis with distribution, statistics, and backtesting*
+
+### Sample Results
 ```
 95% VaR Estimates:
 Historical VaR:  2.16%
